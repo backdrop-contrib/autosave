@@ -6,7 +6,7 @@ Backdrop.behaviors.autosave = {};
 Backdrop.behaviors.autosave.attach = function (context, settings) {
   var autosaveSettings;
 
-  if ($('#autosave-status').size() == 0) {
+  if ($('#autosave-status').length == 0) {
    // Add a div for us to put messages in.
     $('body').append('<div id="autosave-status"></div>');
   }
