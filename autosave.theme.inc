@@ -42,7 +42,7 @@ function autosave_preprocess_autosave_restore_popup(&$vars) {
       'title' => t('Ignore/Delete saved form'),
      ),
    );
-  $vars['ignore_link'] = l(t('Ignore'), NULL, $options);
+  $vars['ignore_link'] = l(t('Ignore'), '', $options);
 
   $options = array(
     'attributes' => array(
